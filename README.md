@@ -66,15 +66,8 @@ My interests include:
 
 ---
 
-## Professional Experience
-
-Software Engineer @ Nomura
-
-Working on enterprise market reference data platforms, AI integrations using Model Context Protocol (MCP), distributed systems, observability, and financial data processing.
-
----
 
 ## Connect with me
 
-- LinkedIn: https://linkedin.com/in/your-link](https://www.linkedin.com/in/ayush2sharma/)
+- LinkedIn: https://www.linkedin.com/in/ayush2sharma/
 - Email: ayush2801sharma@gmail.com
