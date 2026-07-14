@@ -1,16 +1,80 @@
-## Hi there 👋
+# Hi, I'm Ayush Sharma 👋
 
-<!--
-**Ayush28010/Ayush28010** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer at Nomura with experience building scalable backend systems for financial services.
 
-Here are some ideas to get you started:
+My interests include:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Distributed Systems
+- Backend Engineering
+- Financial Markets
+- Observability
+- AI Infrastructure
+- Low Latency Systems
+- Quantitative Trading Technology
+
+---
+
+## Tech Stack
+
+### Languages
+
+- Java
+- C++
+- Python
+- SQL
+- JavaScript
+
+### Backend
+
+- Spring Boot
+- Spring Data JPA
+- REST APIs
+- Apache Kafka
+- TIBCO EMS
+
+### Observability
+
+- OpenTelemetry
+- Grafana
+- Prometheus
+- Loki
+- Mimir
+
+### Databases
+
+- MSSQL
+- Sybase
+- PostgreSQL
+- MySQL
+
+### Tools
+
+- Git
+- Jenkins
+- Linux
+- Maven
+- Ansible
+
+---
+
+## Currently Working On
+
+- Low Latency Order Matching Engine (C++)
+- Market Data Processing Engine
+- Data Structures & Algorithms
+- Quantitative Trading Systems
+
+---
+
+## Professional Experience
+
+Software Engineer @ Nomura
+
+Working on enterprise market reference data platforms, AI integrations using Model Context Protocol (MCP), distributed systems, observability, and financial data processing.
+
+---
+
+## Connect with me
+
+- LinkedIn: https://linkedin.com/in/your-link
+- Email: your@email.com
