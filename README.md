@@ -76,5 +76,5 @@ Working on enterprise market reference data platforms, AI integrations using Mod
 
 ## Connect with me
 
-- LinkedIn: https://linkedin.com/in/your-link
-- Email: your@email.com
+- LinkedIn: https://linkedin.com/in/your-link](https://www.linkedin.com/in/ayush2sharma/)
+- Email: ayush2801sharma@gmail.com
